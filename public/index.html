@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo.png.png.jpeg" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>Welcome to Our Portfolio</p>
+            <h1>Hi, we're<span> Lohith and Chaithanya</span><br>From RYMEC students</h1>
+        </div>
+    </div>
+</div>
+<!-- -----------about---------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Us</h1>
+                <p>We’re two students,Lohith and Chaithanya, currently pursuing our studies in CSE(Artificial Inetlligence and Machine Learning). Passionate about technology and innovation, we’ve developed a strong interest in Python and Data Analytics, and we’re now stepping into the exciting world of Web Development with this being our very first collaborative project
+This website serves as our portfolio — a place to showcase our projects, share what we learn, and display how we use tools like Tableau to turn data into meaningful insights.
+As aspiring professionals, we’re continuously building our skills, experience, and creativity through hands-on learning. Our current goal is to gain valuable internship opportunities and grow into confident, skilled individuals ready to contribute to the tech industry.
+We believe that every project is a step toward improvement, and we’re excited to continue this journey of learning, building, and inspiring through technology.</p>
+            <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Coding languages</span><br>C,Python,DSA(Basic-intermidate)</li>
+                        <li><span>Web Development</span><br>Calculator,logo,Portfolio,FillForm,Journal</li>
+                        <li><span>MongoDB</span><br>Crud Operations,ListingReviews</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2025 - Current</span><br>Enhancing our skills in python and SQL through online course Scalar</li>
+                        <li><span>2024 -Tableau</span><br>we gained hands-on experience in using tableau for data visualization and dashboard creation </li>
+                        <li><span>2025 Data Analytics</span><br>We have Certified of Completion of Data Analytics Job Simulation through Forage </li>
+                        <li><span>2024-2025</span>we learnt Excel(Basic-intermidate) from tutorialspoint youtube channel <br></li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2022</span><br>we completed PU with high score<br>Lohith from SG college<br>chaithanya from VV Independent college</li>
+                        <li><span>2023-2027</span><br>Currently we both are engineer students, Pursing BE in CSE(AI&ML)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ---------services---------------- -->
+<section id="services">
+  <h2 class="section-title">Our Courses & Certificates</h2>
+  <p class="section-subtitle">Explore our demo courses and sample completion certificates.</p>
+
+  <div class="service-container">
+    
+    <div class="service-box">
+      <i class="fas fa-code"></i>
+      <h3>Web Design (HTML & CSS)</h3>
+      <p>Learn how to build and style beautiful websites from scratch using HTML and CSS.</p>
+      <a href="#" class="btn">Explore Course</a>
+      <img src="images/certificate3.png">
+      <a href="images/certificate3.png" class="btn-outline" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="service-box">
+      <i class="fa-brands fa-python"></i>
+      <h3>Python Programming</h3>
+      <p>Understand the basics of Python with real-world examples and mini-projects.</p>
+      <a href="#" class="btn">Explore Course</a>
+      <img src="images/certificate2.png">
+      <a href="images/certificate2.png" class="btn-outline" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="service-box">
+      <i class="fa-solid fa-database"></i>
+      <h3>Data Analytics (Tableau)</h3>
+      <p>Learn to visualize and analyze data using Tableau dashboards and insights.</p>
+      <a href="https://youtube.com/playlist?list=PLWPirh4EWFpGXTBu8ldLZGJCUeTMBpJFK&si=bIx5vlEmpJiU_XSZ" class="btn">Explore Course</a>
+      <img src="images/certificate1.png">
+      <a href="images/certificate1.png" class="btn-outline" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="service-box">
+      <i class="fa-solid fa-database"></i>
+      <h3>Power BI Dashboards</h3>
+      <p>Create interactive reports and dashboards with Microsoft Power BI tools.</p>
+      <a href="https://youtu.be/2FlVADp6PCw?si=rSO4WF7yWZ1zhQoZ" class="btn">Explore Course</a>
+      <img src="images/certificate4.png">
+      <a href="images/certificate4.png" class="btn-outline" target="_blank">View Certificate</a>
+    </div>
+
+  </div>
+
+  <p class="note">Note: These courses and certificates are created as demo content for portfolio and learning purposes.</p>
+</section>
+<!-- ----------portfolio------------ -->
+<section id="portfolio">
+  <h2 class="section-title">Our Portfolio</h2>
+  <p class="section-subtitle">A glimpse of Our projects, certificates, and learning journey</p>
+
+  <!-- Projects -->
+  <div class="portfolio-container">
+    <div class="portfolio-card">
+      <img src="images/project2.png" alt="Data analytics">
+      <a href="images/project2.png" class="btn-outline" target="_blank">View Certificate</a>
+      <h3>job simulation of Data analytics by Forage</h3>
+      <p>Built an interactive data dashboard using tableau to represent key business metrics and trends.<br> Applied excel techniques to organize data sets and generate meaningful,data-driven insights.</p>
+    </div>
+
+    <div class="portfolio-card">
+      <img src="images/dashboard2.png" alt="Tableau">
+      <a href="https://public.tableau.com/app/profile/lohith.chaithanya/viz/EcommerceSalesDashboard1_17639808392600/Dashboard1?publish=yes" class="btn-outline" target="_blank">view Dashboard</a>
+      <h3>Ecommerce Sales Dashboard (Tableau)</h3>
+      <p>Created an interactive dashboard showing KPIs and performance metrics.</p>
+    </div>
+
+    <div class="portfolio-card">
+      <img src="images/website  template.png" alt="Web Design">
+      <a href="images/website  template.png" class="btn-outline" target="_blank">View Template</a>
+      <h3>Website Template</h3>
+      <p>Developed a responsive web template for personal and academic projects.</p>
+    </div>
+    
+    <div class="portfolio-card">
+      <img src="images/dashboard1.png" alt="Web Design">
+      <a href="images/dashboard1.png" class="btn-outline" target="_blank">View Dashboard</a>
+      <h3> Car Sales Dashboard(PowerBi)</h3>
+      <p>Created an interactive dashboard showing different in car Sales.</p>
+    </div>
+  </div>
+
+  <!-- Learning Journey -->
+  <div class="goals">
+    <h2>Learning Journey</h2>
+    <p>Currently we're enhancing our knowledge in Python and SQL through Scaler and building advanced dashboards using Tableau and Power BI. I'm also exploring front-end design to combine analytics and presentation effectively.</p>
+  </div>
+</section>
+<!-- ----------contact------------- -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i> lohithchintu0@gmail.com</p>
+                <p><i class="fas fa-phone-square-alt"></i> 8884180256</p>
+                <div class="social-icons">
+                    <a href=""><i class="fab fa-instagram"></i></a>
+                    <a href=""><i class="fab fa-linkedin"></i></a>
+                </div>
+                <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <script>const form = document.getElementById("contactForm");
+                form.addEventListener("submit", async (e) => {
+                  e.preventDefault();
+                  const formData = {
+                    name: form.name.value,
+                    email: form.email.value,
+                    message: form.message.value
+                  };
+                  const res = await fetch("/contact", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(formData)
+                  });
+                  const data = await res.json();
+                  alert("Message Sent Successfully!");
+                  form.reset();
+                   });
+                   </script>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © LC. Made wtih <i class="fas fa-heart"></i> by lohithchaithanya </a></p>
+    </div>
+</div>
+
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+<script>
+
+    var sidemeu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemeu.style.right = "0";
+    }
+    function closemenu(){
+        sidemeu.style.right = "-200px";
+    }
+
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("contactForm");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const formData = {
+      name: form.name.value,
+      email: form.email.value,
+      message: form.message.value
+    };
+
+    const res = await fetch("/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(formData)
+    });
+
+    const result = await res.json();
+    alert(result.message);
+    form.reset();
+  });
+});
+</script>
+</body>
+</html>
